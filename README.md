@@ -1,6 +1,6 @@
 # GIIB - Grupo de Investigación en Ingeniería Biomédica
 
-Sitio web institucional del Grupo de Investigación en Ingeniería Biomédica (GIIB) de la Facultad de Ingeniería de la Universidad Nacional de Asunción (FP-UNA), Paraguay.
+Sitio web institucional del Grupo de Investigación en Ingeniería Biomédica (GIIB) de la Facultad Politécnica de la Universidad Nacional de Asunción (FP-UNA), Paraguay.
 
 Disponible en: https://giib-fpuna.github.io
 
